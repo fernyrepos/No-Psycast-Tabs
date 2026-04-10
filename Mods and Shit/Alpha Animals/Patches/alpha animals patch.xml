@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>              
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="AAVPE_HeraldOfTheBlackHive"]/tab</xpath>
+                    <value>
+                        <tab>Psycasts</tab>
+                    </value>
+                </Operation>
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="AAVPE_Oculist"]/tab</xpath>
+                    <value>
+                        <tab>Psycasts</tab>
+                    </value>
+                </Operation>
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="AAVPE_Xenoseer"]/tab</xpath>
+                    <value>
+                        <tab>Psycasts</tab>
+                    </value>
+                </Operation>
+                <Operation Class="PatchOperationReplace">
+                    <xpath>Defs/VanillaPsycastsExpanded.PsycasterPathDef[defName="AAVPE_Ravager"]/tab</xpath>
+                    <value>
+                        <tab>Psycasts</tab>
+                    </value>
+                </Operation>        
+</Patch>
